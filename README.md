@@ -4,7 +4,7 @@ This project is about checking if the **final LP score** (`aggregated_lp_score`)
 
 ---
 
-## 🔍 What I Did
+## What I Did
 1. **Reconstructability**  
    Tried to rebuild the final score using the pool/category breakdowns and then compared it with the given aggregated score.  
    → Result saved in: `reconstructability.csv`
@@ -23,7 +23,7 @@ This project is about checking if the **final LP score** (`aggregated_lp_score`)
 
 ---
 
-## ⚙️ How to Run
+## How to Run
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
@@ -38,7 +38,7 @@ This project is about checking if the **final LP score** (`aggregated_lp_score`)
 
 ---
 
-## 📂 Outputs
+## Outputs
 After running, you’ll find these in the `outputs/` folder:
 
 - **`reconstructability.csv`** → shows if the final score can be reconstructed and the error values.  
@@ -49,7 +49,7 @@ After running, you’ll find these in the `outputs/` folder:
 
 ---
 
-## 📝 Notes
+## Notes
 - Sometimes the numbers don’t perfectly add up. This might be because the real formula uses hidden weights or extra adjustments.  
 - The project is about validating consistency, not about finding the “exact secret formula.”  
 - This work is done as part of the assignment, so the explanations are kept simple.  
